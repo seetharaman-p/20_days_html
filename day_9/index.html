@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <h1>Registration Form</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Registration Information</legend>
+                <div>
+                     <label for="fname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" title="Full Name" placeholder="Enter your full name!" maxlength="20" required>
+                </div>
+                <div>
+                     <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" title="Age" placeholder="Enter your age here" min="18" max="60" required>
+                </div>
+                <div>
+                     <label for="phone">Phone Number:</label>
+                    <input type = "tel" id="phone" name="phone" title="Phone Number" pattern="[0-9]{10}" placeholder="Enter your phone number" required>
+                </div>
+                <div>
+                     <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" title="Email" placeholder="Enter your email here"  autocomplete="on" required>
+                </div>
+                <div>
+                    <label for="country">Country:</label>
+                    <select id="country" name="country" title="Country" value= "India" disabled>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                    </select>
+                </div>
+                <div>
+                <button type="submit">Submit</button>
+                </div>
+            </fieldset>
+            
+        </form>
+    </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 15: Advanced Graphics</title>
+</head>
+
+<body>
+
+<h1>Advanced HTML5: SVG vs Canvas</h1>
+
+<section>
+    <h2>1. SVG Rectangle</h2>
+
+    <svg width="200" height="100" role="img" aria-label="Orange rectangle graphic">
+        <rect 
+            x="10" 
+            y="10" 
+            width="150" 
+            height="80"
+            fill="orange"
+            stroke="black"
+            stroke-width="5"
+            opacity="0.7"
+        />
+    </svg>
+</section>
+
+<hr>
+
+<section>
+    <h2>2. Canvas Drawing</h2>
+
+    <canvas id="taskCanvas" width="300" height="150" style="background:#f0f0f0;">
+        Your browser does not support canvas.
+    </canvas>
+</section>
+
+<script>
+const c = document.getElementById("taskCanvas");
+const ctx = c.getContext("2d");
+
+// Line
+ctx.beginPath();
+ctx.moveTo(0, 0);
+ctx.lineTo(300, 150);
+ctx.strokeStyle = "red";
+ctx.lineWidth = 5;
+ctx.stroke();
+
+// Rectangle
+ctx.fillStyle = "green";
+ctx.fillRect(100, 40, 100, 70);
+</script>
+
+</body>
+</html>

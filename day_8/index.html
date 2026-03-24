@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Survey Form</title>
+    </head>
+    <body>
+        <h1>Survey Form</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information: </legend>
+                </div>
+                <label for="fname">Full Name:</label>
+                <input type="text" id="fname" name="fname" placeholder="Enter your Full Name" required>
+                </div>
+                <div>
+                <label for="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="other" required>
+                <label for="other">Other</label>
+                </div>
+                <div>
+                <label for="Skill">Skill</label>
+                <input type="checkbox" id="html" name="skill" value="html">
+                <label for="html">HTML</label>
+                <input type="checkbox" id="css" name="skill" value="css">
+                <label for="css">CSS</label>
+                <input type="checkbox" id="js" name="skill" value="js">
+                <label for="js">JavaScript</label>
+                </div>
+                <div>
+                <label for="experiance">Experience Level:</label>
+                <select id="experiance" name="experiance" required>
+                    <option value="">Select Experience Level</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+                </div>
+                <div>
+                <label for="feedback">Feedback:</label>
+                <textarea id="feedback" name="feedback" placeholder="Enter your feedback here..." required></textarea>
+                </div>
+                <div>
+                <button type="submit">Submit</button>
+                </div>
+            </fieldset>
+        </form>
+    </body>
+</html>

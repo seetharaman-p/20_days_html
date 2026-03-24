@@ -1,0 +1,126 @@
+📅 20-Day HTML Advanced Learning Plan
+Week 1 – Foundations
+
+Day 1: HTML Introduction & Page Structure
+
+Topics: <!DOCTYPE>, <html>, <head>, <body>, <title>, headings <h1>–<h6>, paragraphs <p>.
+
+Task: Create your first web page with your name & intro.
+
+Day 2: Text Formatting
+
+Topics: <b>, <strong>, <i>, <em>, <u>, <sup>, <sub>, <blockquote>, <q>, <abbr>.
+
+Task: Write a biography using formatting tags.
+
+Day 3: Links & Navigation
+
+Topics: <a href>, relative vs absolute links, target="_blank", bookmarks with id.
+
+Task: Create a personal homepage with 3 links (internal + external).
+
+Day 4: Images
+
+Topics: <img>, attributes (src, alt, width, height).
+
+Task: Create a small image gallery with captions.
+
+Day 5: Lists
+
+Topics: Ordered <ol>, Unordered <ul>, Definition <dl>.
+
+Task: Make a recipe page with step-by-step ordered instructions.
+
+Day 6: Tables
+
+Topics: <table>, <tr>, <td>, <th>, rowspan, colspan.
+
+Task: Create a timetable or student marksheet.
+
+Day 7: Forms (Part 1 – Basics)
+
+Topics: <form>, <input>, type (text, password, email, number), <label>.
+
+Task: Build a simple login form.
+
+Week 2 – Deep Dive
+
+Day 8: Forms (Part 2 – Advanced)
+
+Topics: radio, checkbox, <select>, <textarea>, <button>.
+
+Task: Build a survey form.
+
+Day 9: Forms (Part 3 – Attributes)
+
+Topics: required, placeholder, value, readonly, disabled, autocomplete.
+
+Task: Enhance your survey form with validation attributes.
+
+Day 10: Semantic HTML
+
+Topics: <header>, <nav>, <article>, <section>, <aside>, <footer>.
+
+Task: Rebuild your homepage using semantic tags.
+
+Day 11: Multimedia
+
+Topics: <audio>, <video>, <source>, <track>, attributes (controls, autoplay, loop).
+
+Task: Add an audio player & video player to your site.
+
+Day 12: Iframes & Embeds
+
+Topics: <iframe>, embedding YouTube, Google Maps.
+
+Task: Create a “Contact Us” page with Google Map embedded.
+
+Day 13: Meta Tags & SEO Basics
+
+Topics: <meta charset>, <meta name="description">, <meta name="keywords">, <meta name="viewport">.
+
+Task: Add SEO meta tags to your homepage.
+
+Day 14: Accessibility & Best Practices
+
+Topics: alt, aria-label, tabindex, semantic headings for screen readers.
+
+Task: Improve your form & homepage for accessibility.
+
+Week 3 – Advanced Features
+
+Day 15: HTML5 APIs (Intro)
+
+Topics: <canvas>, <svg>, drag & drop (intro).
+
+Task: Draw a basic SVG shape & embed it.
+
+Day 16: Advanced Forms & Validation
+
+Topics: pattern, min, max, step, novalidate.
+
+Task: Create a registration form with advanced validation.
+
+Day 17: Data & Storage Tags
+
+Topics: <data>, <time>, <progress>, <meter>.
+
+Task: Build a progress tracker page.
+
+Day 18: Advanced Tables
+
+Topics: <caption>, <colgroup>, accessibility roles in tables.
+
+Task: Create a finance report table.
+
+Day 19: Microdata & Schema.org
+
+Topics: itemscope, itemtype, itemprop for structured data.
+
+Task: Add schema markup for a blog article.
+
+Day 20: Final Project
+
+Task: Create a portfolio website (Homepage, About, Projects, Contact with form, Media, Table).
+
+Must include: semantic HTML, forms, media, accessibility, SEO tags.
